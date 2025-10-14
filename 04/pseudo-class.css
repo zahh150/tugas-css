@@ -1,0 +1,13 @@
+selector:psudo-class {
+  /* definisi properti di sini*/
+
+  a:hover {
+  color: green;
+}
+p span {
+  color: magenta;
+}
+p::first-line {
+  color: magenta;
+}
+}
